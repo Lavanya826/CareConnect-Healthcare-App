@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Support Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>🤍 CareConnect NGO</h2>
+</div>
+
+<div class="container">
+    <h1>Healthcare Support Portal</h1>
+    <p class="subtitle">We are here to help patients, volunteers, and donors.</p>
+
+    <div class="card">
+        <h3>Submit Your Request</h3>
+
+        <form id="supportForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="query" placeholder="Describe your problem or request..." required></textarea>
+            <button type="submit">Submit Request</button>
+        </form>
+
+        <p id="result"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
